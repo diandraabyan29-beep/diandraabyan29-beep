@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**diandraabyan29-beep/diandraabyan29-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Halo! 👋 Saya Diandra Abyan Zahran
 
-Here are some ideas to get you started:
+### Junior Frontend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Saya sedang mengembangkan kemampuan di bidang Web Development, khususnya Frontend Development.
+
+Saya senang belajar dan membangun website yang responsif, sederhana, dan mudah digunakan.
+
+### 🛠️ Teknologi yang Saya Pelajari
+
+- HTML
+- CSS
+- JavaScript
+- React JS
+- Tailwind CSS
+- Git & GitHub
+
+### 🚀 Fokus Saat Ini
+
+- Memperkuat fundamental JavaScript
+- Mengembangkan kemampuan React JS
+- Belajar menggunakan REST API
+- Membangun proyek website untuk portofolio
+
+### 📂 Proyek Saya
+
+- Landing Page Produk
+- Website Company Profile
+- Personal Portfolio
+
+### 📫 Hubungi Saya
+
+- GitHub: https://github.com/diandraabyan29-beep
+- LinkedIn: [Profil LinkedIn](https://www.linkedin.com/)
+
+---
+
+*Terus belajar, terus membangun, dan terus berkembang.*
